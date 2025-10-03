@@ -1,0 +1,12 @@
+{
+  "name": "plateit-shape-symmetry",
+  "version": "1.0.0",
+  "dependencies": {
+    "canvas": "^3.2.0",
+    "cheerio": "^1.1.2",
+    "fast-glob": "^3.3.3",
+    "fs-extra": "^11.3.1",
+    "jsdom": "^26.1.0",
+    "paper": "^0.12.18"
+  }
+}
